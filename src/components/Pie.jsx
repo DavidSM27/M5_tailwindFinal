@@ -1,3 +1,5 @@
+import { coches } from '../data/coches.js'
+
 export default function Pie() {
   return (
     <footer
@@ -17,6 +19,21 @@ export default function Pie() {
         <p className="text-sm text-gray-700 dark:text-gray-300">
           Proyecto ficticio con datos inventados.
         </p>
+      </div>
+      <div className="mx-auto max-w-7xl px-4 pb-8 text-sm text-gray-700 md:px-8 dark:text-gray-300">
+        <p>Fotos de Wikimedia Commons, redimensionadas y recortadas:</p>
+        <ul className="flex flex-col md:flex-row md:flex-wrap md:gap-x-6">
+          {coches.map(({ id, modelo, foto }) => (
+            <li key={id}>
+              <a
+                href={foto.url}
+                className="inline-flex min-h-11 items-center rounded-lg underline hover:text-marca focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:outline-hidden dark:hover:text-marca-claro dark:focus-visible:ring-blue-400"
+              >
+                {modelo}: {foto.autor} ({foto.licencia})
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </footer>
   )

@@ -27,7 +27,7 @@ npm run format   # ordenar clases
 
 ```
 src/
-  assets/       siluetas SVG propias
+  assets/       fotos de Wikimedia Commons (créditos en el pie de la página)
   components/   Boton, Cabecera, Hero, Estadisticas, Catalogo, TarjetaCoche, Pie
   data/         coches.js
   lib/          cn.js
@@ -48,12 +48,15 @@ src/
 Este proyecto se ha desarrollado con **Claude Code** (Anthropic), con varios subagentes.
 
 **Hecho por la IA:**
+
 - Leer la teoría de la asignatura y la rúbrica.
-- Escribir la configuración, los componentes, las ilustraciones SVG, el README y el workflow de despliegue.
+- Escribir la configuración, los componentes, el README y el workflow de despliegue.
 - Revisar el código contra la rúbrica, probar la página en el navegador y corregir los fallos detectados.
+- Buscar y seleccionar las fotos con licencia libre (las fotografías son de sus autores, no generadas por IA).
 - Crear el repositorio, hacer los commits y publicarlo en GitHub Pages.
 
 **Hecho por mí:**
+
 - Elegir la temática y la tecnología, y pedir que el proyecto fuera muy simple.
 - Facilitar la teoría y la rúbrica.
 - Indicar cuándo hacer los commits y la publicación.

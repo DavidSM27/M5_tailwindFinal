@@ -1,4 +1,4 @@
-import skyline from '../assets/skyline.svg'
+import skyline from '../assets/skyline.jpg'
 
 export default function Hero() {
   return (
