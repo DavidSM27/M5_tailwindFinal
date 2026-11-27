@@ -2,6 +2,8 @@
 
 Landing page de un producto inventado: un importador de deportivos japoneses clásicos. Los precios y datos comerciales son ficticios.
 
+**Demo:** https://davidsm27.github.io/M5_tailwindFinal/
+
 ## Tecnología
 
 - React + Vite
