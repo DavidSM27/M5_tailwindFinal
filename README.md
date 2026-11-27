@@ -38,11 +38,24 @@ src/
 ## Qué demuestra
 
 - **Responsive mobile-first:** estilos base para 360 px, ampliados con breakpoints.
-- **Sistema de diseño:** colores, tipografía, breakpoint y espaciado propios en `@theme`.
+- **Sistema de diseño:** colores, tipografía, un breakpoint y un token de espaciado (`--spacing-seccion`) propios en `@theme`.
 - **Flexbox y Grid:** flex para barras y filas, grid para estadísticas y catálogo.
 - **Modo oscuro:** variante `dark` manual por clase en `<html>`.
 - **Bonus:** animación de entrada con `@keyframes` registrada en `@theme` (`animate-entrada`).
 
 ## Declaración de uso de IA
 
-Este proyecto se ha generado con **Claude Code** (Anthropic). La IA leyó la teoría de la asignatura y la rúbrica y escribió la configuración, los componentes, las ilustraciones SVG y este README, repartiendo el trabajo entre varios subagentes. Mi aportación fue definir la temática y los requisitos y facilitar la teoría y la rúbrica.
+Este proyecto se ha desarrollado con **Claude Code** (Anthropic), con varios subagentes.
+
+**Hecho por la IA:**
+- Leer la teoría de la asignatura y la rúbrica.
+- Escribir la configuración, los componentes, las ilustraciones SVG, el README y el workflow de despliegue.
+- Revisar el código contra la rúbrica, probar la página en el navegador y corregir los fallos detectados.
+- Crear el repositorio, hacer los commits y publicarlo en GitHub Pages.
+
+**Hecho por mí:**
+- Elegir la temática y la tecnología, y pedir que el proyecto fuera muy simple.
+- Facilitar la teoría y la rúbrica.
+- Indicar cuándo hacer los commits y la publicación.
+
+Los commits se crearon con el proyecto ya terminado, agrupados por partes, por lo que no reflejan el orden real de desarrollo.
