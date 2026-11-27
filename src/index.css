@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+
+/* Modo oscuro manual: clase .dark en <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Sistema de diseño: "noche en Tokio" */
+@theme {
+  --color-marca: #be123c;
+  --color-marca-fuerte: #9f1239;
+  --color-marca-claro: #fb7185;
+  --color-papel: #faf7f2;
+  --color-superficie: #ffffff;
+  --color-asfalto: #0b0b12;
+  --color-carbon: #16161f;
+  --font-display: 'Orbitron', sans-serif;
+  --breakpoint-3xl: 120rem;
+  --spacing-seccion: 5rem;
+
+  /* Bonus: animación de entrada registrada como utilidad animate-entrada */
+  --animate-entrada: entrada 0.6s ease-out both;
+  @keyframes entrada {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
